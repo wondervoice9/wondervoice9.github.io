@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wondervoice9.jakubnews",
+      "sha256_cert_fingerprints": [
+        "49:9E:1A:BB:9E:B5:1F:9A:AF:D4:89:1F:0C:63:96:37:02:A0:75:56:69:66:95:BA:56:E0:7A:78:9B:FE:FC:39"
+      ]
+    }
+  }
+]
